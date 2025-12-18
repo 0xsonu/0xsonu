@@ -4,7 +4,7 @@
 
 I am a Software Developer with **2+ years of experience** designing, building, and operating **high-throughput, low-latency distributed systems** in production. Currently working at **Tata Consultancy Services (TCS)** on large-scale **telecom streaming platforms for Ericsson**, where I focus on **performance engineering, system design, and cloud-native operations**.
 
-My work spans **Java, Go, and Rust**, with deep involvement in **event-driven architectures, binary serialization, Kubernetes security, and performance-critical tooling**. I specialize in building systems that deliver **predictable performance under heavy load** and operate reliably in **production Kubernetes environments**.
+My work spans **Java, Go, and Rust**, with deep involvement in **event-driven architectures, binary serialization, Kubernetes, and performance-critical tooling**. I specialize in building systems that deliver **predictable performance under heavy load** and operate reliably in **production Kubernetes environments**.
 
 ---
 
@@ -39,7 +39,7 @@ My work spans **Java, Go, and Rust**, with deep involvement in **event-driven ar
 - High-throughput event streaming & real-time systems
 - Low-latency system design and performance optimization
 - Distributed systems and cloud-native architectures
-- Kubernetes security, RBAC, and secrets management
+- Docker, Kubernetes, RBAC, and secrets management
 - Benchmarking, profiling, and cost-efficient simulation
 
 ---
@@ -50,7 +50,7 @@ My work spans **Java, Go, and Rust**, with deep involvement in **event-driven ar
 Java, Go, Rust, Python, TypeScript, JavaScript, SQL, NoSQL
 
 **Systems & Frameworks**  
-Spring, Kafka, Redis, Node.js, React, Distributed Systems, OOP, SOLID
+Spring Boot, Kafka, Redis, Node.js, React, Distributed Systems, OOP, SOLID
 
 **Infrastructure & DevOps**  
 Docker, Kubernetes, Helm, AWS, Linux, Bash, CI/CD, Jenkins, Gerrit
@@ -63,9 +63,9 @@ Grafana, Prometheus, Git
 ## Online Presence
 
 [<img height="30" src="https://img.shields.io/badge/linkedin-blue.svg?&style=for-the-badge&logo=linkedin&logoColor=white" />][linkedin]
-[<img height="30" src="https://img.shields.io/badge/Hackerrank-%231DA1F2.svg?&style=for-the-badge&logo=hackerrank&logoColor=black" />][hackerrank]
 [<img height="30" src="https://img.shields.io/badge/Leetcode-%231DA1F2.svg?&style=for-the-badge&logo=leetcode&logoColor=black" />][leetcode]
 [<img height="30" src="https://img.shields.io/badge/twitter-%231DA1F2.svg?&style=for-the-badge&logo=twitter&logoColor=white" />][twitter]
+<!-- [<img height="30" src="https://img.shields.io/badge/Hackerrank-%231DA1F2.svg?&style=for-the-badge&logo=hackerrank&logoColor=black" />][hackerrank] -->
 
 ---
 
@@ -107,4 +107,4 @@ Grafana, Prometheus, Git
 [twitter]: https://twitter.com/sonuk08
 [linkedin]: https://www.linkedin.com/in/0xsonu/
 [hackerrank]: https://www.hackerrank.com/sonu_kumar_08
-[leetcode]: https://leetcode.com/netscape/
+[leetcode]: https://leetcode.com/u/0xsonu/
