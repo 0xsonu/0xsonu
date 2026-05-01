@@ -81,11 +81,11 @@ Grafana, Prometheus, Git
 </a>
 
 <a href="https://github.com/0xsonu/">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xsonu&theme=chartreuse-dark&langs_count=5&count_private=true&hide=css,html"/>
+  <img align="center" src="https://github-readme-stats-0xsonu.vercel.app/api/top-langs/?username=0xsonu&theme=chartreuse-dark&langs_count=5&count_private=true&hide=css,html"/>
 </a>
 
 <a href="https://github.com/0xsonu/">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/?username=0xsonu&theme=chartreuse-dark&count_private=true&show_icons=true&line_height=40&rank_icon=percentile" />
+  <img align="center" src="https://github-readme-stats-0xsonu.vercel.app/api/?username=0xsonu&theme=chartreuse-dark&count_private=true&show_icons=true&line_height=40&rank_icon=percentile" />
 </a>
 
 ---
@@ -93,11 +93,11 @@ Grafana, Prometheus, Git
 ## Featured Repositories
 
 <a href="https://github.com/0xsonu/AWS_Backend">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=0xsonu&repo=AWS_Backend&theme=chartreuse-dark&show_owner=true" />
+  <img align="center" src="https://github-readme-stats-0xsonu.vercel.app/api/pin/?username=0xsonu&repo=AWS_Backend&theme=chartreuse-dark&show_owner=true" />
 </a>
 
 <a href="https://github.com/0xsonu/Placement-prepration">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=0xsonu&repo=Placement-prepration&theme=chartreuse-dark&show_owner=true" />
+  <img align="center" src="https://github-readme-stats-0xsonu.vercel.app/api/pin/?username=0xsonu&repo=Placement-prepration&theme=chartreuse-dark&show_owner=true" />
 </a>
 
 ---
