@@ -1,110 +1,130 @@
-# Hello, <img src="./wave.gif" width="30px"> I am Sonu Kumar
+<p align="center">
+  <img src="./sde_sonu.png" alt="Sonu Kumar — Software Engineer | Build, Optimize, Scale" width="100%" />
+</p>
 
-## Software Developer | Distributed Systems | High-Performance Streaming
+<h1 align="center">Hey, I'm Sonu Kumar 👋</h1>
 
-I am a Software Developer with **2+ years of experience** designing, building, and operating **high-throughput, low-latency distributed systems** in production. Currently working at **Tata Consultancy Services (TCS)** on large-scale **telecom streaming platforms for Ericsson**, where I focus on **performance engineering, system design, and cloud-native operations**.
+<h3 align="center">Software Engineer · Backend & Systems Engineering · High-Performance Distributed Systems</h3>
 
-My work spans **Java, Go, and Rust**, with deep involvement in **event-driven architectures, binary serialization, Kubernetes, and performance-critical tooling**. I specialize in building systems that deliver **predictable performance under heavy load** and operate reliably in **production Kubernetes environments**.
+<p align="center">
+  <a href="https://www.linkedin.com/in/0xsonu/">LinkedIn</a> ·
+  <a href="https://github.com/0xsonu">GitHub</a> ·
+  <a href="https://leetcode.com/u/0xsonu/">LeetCode</a>
+</p>
+
+I’m a Software Engineer with **3+ years of experience** building backend applications and performance-critical systems. I currently work at **Tata Consultancy Services (TCS), contributing to Ericsson telecom platforms**. My work focuses on high-throughput event streaming, low-latency processing, performance engineering, and cloud-native systems.
+
+I enjoy understanding software from first principles: profiling hot paths, reasoning about memory and concurrency, designing reliable data pipelines, and making systems perform predictably under load. My primary engineering languages are **Java and Rust**, and I also work with technologies across backend development, automation, and infrastructure.
+
+> **Build · Optimize · Scale** — Turning ideas into reliable systems.
 
 ---
 
 ## Professional Experience
 
-### Tata Consultancy Services — Software Developer  
-**Ericsson | Jan 2024 – Present | Mumbai**
+### Tata Consultancy Services — Software Developer
+**Ericsson | January 2024 – Present | Mumbai, India**
 
-- Developed **6 production-grade streaming microservices** in **Java and Go**, achieving **sub-millisecond latency** through optimized memory layouts, constant-time serialization, and CPU-efficient pipelines.
-- Achieved **96M events/sec peak throughput** in benchmark environments using **binary encodings (Protobuf, ASN.1)**, zero-copy processing, batching, and backpressure-aware designs.
-- Built a **real-time orchestration platform** to dynamically control event streams (start/stop, EPS throttling, pattern switching), reducing redeployments and improving test flexibility.
-- Created **performance-critical internal tools in Rust**, eliminating GC overhead and reducing CPU usage in core hot paths while maintaining memory safety.
-- Designed secure event pipelines using **Kafka** for durability and **Redis** for low-latency caching, with integrated **authN/authZ, ACLs, and restricted topic operations**.
-- Implemented platform-level security using **Kubernetes RBAC, namespace isolation, and least-privilege service accounts**.
-- Secured sensitive configurations via **encrypted Kubernetes secrets** and controlled distribution policies.
-- Automated provisioning and CI/CD workflows using **Python and Bash**, enabling reproducible and audit-ready deployments.
-- Enabled simulation of **100,000+ telecom nodes**, replacing **$70M+ worth of physical test hardware** and significantly reducing annual validation costs.
+- Develop and improve **production-grade telecom streaming microservices** using **Java and Rust**, with a focus on low-latency processing and predictable performance.
+- Contribute to a streaming platform that has achieved **peak benchmark throughput of 96 million events per second** through optimized processing pipelines, binary serialization, zero-copy techniques, batching, and backpressure.
+- Work with **Protobuf and ASN.1** encoding in performance-sensitive event-processing paths.
+- Build and enhance stream-control orchestration capabilities, including stream start/stop, EPS throttling, and pattern switching.
+- Develop performance-critical tooling in **Rust**, focusing on efficient memory use, CPU utilization, and safe low-level processing.
+- Work with **Kubernetes and cloud-native environments** to deploy, operate, and validate streaming workloads.
 
----
+### Dappunk — Full Stack Developer
+**Remote | May 2023 – January 2024**
 
-### Dappunk — Backend Developer  
-**Remote | Jun 2023 – Dec 2023**
-
-- Built and maintained **150+ REST APIs**, ensuring efficient and reliable communication between frontend and backend systems.
-- Designed and deployed scalable infrastructure using **Docker, Kubernetes, and AWS**, achieving **99.9% production uptime**.
-- Configured and monitored services using **AWS EKS, CloudWatch, and RDS**, improving observability and operational reliability.
+- Built frontend experiences using **React Native and TypeScript**, contributing to more than **100 application screens**.
+- Developed and maintained **150+ backend routes** using **Node.js and Express**.
+- Integrated services and product capabilities involving **Stripe, Alchemy, and WebSockets**.
+- Worked with **Redis and AWS** as part of the application's backend and deployment stack.
 
 ---
 
-## Key Technical Focus Areas
+## Engineering Focus
 
-- High-throughput event streaming & real-time systems
-- Low-latency system design and performance optimization
-- Distributed systems and cloud-native architectures
-- Docker, Kubernetes, RBAC, and secrets management
-- Benchmarking, profiling, and cost-efficient simulation
+- **Backend & systems engineering:** service design, APIs, concurrency, memory efficiency, and reliability.
+- **Performance engineering:** profiling, benchmarking, throughput optimization, latency reduction, and CPU-efficient processing.
+- **Distributed systems:** event-driven architectures, streaming pipelines, serialization, batching, and backpressure.
+- **Cloud-native infrastructure:** Kubernetes, containers, Linux, deployment automation, and operational tooling.
+- **Data systems:** event ingestion, processing pipelines, caching, and database fundamentals.
 
----
-
-## Tech Stack
-
-**Languages**  
-Java, Go, Rust, Python, TypeScript, JavaScript, SQL, NoSQL
-
-**Systems & Frameworks**  
-Spring Boot, Kafka, Redis, Node.js, React, Distributed Systems, OOP, SOLID
-
-**Infrastructure & DevOps**  
-Docker, Kubernetes, Helm, AWS, Linux, Bash, CI/CD, Jenkins, Gerrit
-
-**Observability & Tooling**  
-Grafana, Prometheus, Git
+I also actively explore **AI/ML, 3D graphics and game-engine development, and geospatial computing**.
 
 ---
 
-## Online Presence
+## Technology Stack
 
-[<img height="30" src="https://img.shields.io/badge/linkedin-blue.svg?&style=for-the-badge&logo=linkedin&logoColor=white" />][linkedin]
-[<img height="30" src="https://img.shields.io/badge/Leetcode-%231DA1F2.svg?&style=for-the-badge&logo=leetcode&logoColor=black" />][leetcode]
-[<img height="30" src="https://img.shields.io/badge/twitter-%231DA1F2.svg?&style=for-the-badge&logo=twitter&logoColor=white" />][twitter]
-<!-- [<img height="30" src="https://img.shields.io/badge/Hackerrank-%231DA1F2.svg?&style=for-the-badge&logo=hackerrank&logoColor=black" />][hackerrank] -->
+**Languages**
 
----
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
-## GitHub Activity & Statistics
+**Backend, Streaming & Data**
 
-<a href="https://github.com/0xsonu/">
-  <img align="center" height="230px" src="https://github-readme-streak-stats.herokuapp.com/?user=0xsonu&theme=chartreuse-dark&layout=compact" />
-  <img align="center" src="https://github-profile-trophy.vercel.app/?username=0xsonu&column=2&row=2&layout=compact&theme=darkhub&no-frame=true&no-bg=true"/>
-</a>
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Protocol Buffers](https://img.shields.io/badge/Protocol_Buffers-4285F4?style=flat-square&logo=google&logoColor=white)
 
-<a href="https://github.com/0xsonu/">
-  <img align="center" height="280px" src="https://github-readme-activity-graph.vercel.app/graph?username=0xsonu&bg_color=000000&color=7ffe00&line=00adfe&point=7ffe00&area=true&custom_title=Recent%20Contribution%20Activity" />
-</a>
+**Infrastructure & Engineering Tools**
 
-<a href="https://github.com/0xsonu/">
-  <img align="center" src="https://github-readme-stats-0xsonu.vercel.app/api/top-langs/?username=0xsonu&theme=chartreuse-dark&langs_count=5&count_private=true&hide=css,html"/>
-</a>
-
-<a href="https://github.com/0xsonu/">
-  <img align="center" src="https://github-readme-stats-0xsonu.vercel.app/api/?username=0xsonu&theme=chartreuse-dark&count_private=true&show_icons=true&line_height=40&rank_icon=percentile" />
-</a>
-
----
-
-## Featured Repositories
-
-<a href="https://github.com/0xsonu/AWS_Backend">
-  <img align="center" src="https://github-readme-stats-0xsonu.vercel.app/api/pin/?username=0xsonu&repo=AWS_Backend&theme=chartreuse-dark&show_owner=true" />
-</a>
-
-<a href="https://github.com/0xsonu/Placement-prepration">
-  <img align="center" src="https://github-readme-stats-0xsonu.vercel.app/api/pin/?username=0xsonu&repo=Placement-prepration&theme=chartreuse-dark&show_owner=true" />
-</a>
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
 
-<h2 align="center">Show ❤️ by starring repositories you find useful</h2>
+## GitHub
 
-[twitter]: https://twitter.com/sonuk08
-[linkedin]: https://www.linkedin.com/in/0xsonu/
-[hackerrank]: https://www.hackerrank.com/sonu_kumar_08
-[leetcode]: https://leetcode.com/u/0xsonu/
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=0xsonu&show_icons=true&theme=tokyonight&hide_border=true" alt="Sonu's GitHub statistics" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xsonu&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Most used languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=0xsonu&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</p>
+
+---
+
+## Selected Repositories
+
+<p>
+  <a href="https://github.com/0xsonu/AWS_Backend">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=0xsonu&repo=AWS_Backend&theme=tokyonight&hide_border=true" alt="AWS Backend repository" />
+  </a>
+  <a href="https://github.com/0xsonu/Placement-prepration">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=0xsonu&repo=Placement-prepration&theme=tokyonight&hide_border=true" alt="Placement preparation repository" />
+  </a>
+</p>
+
+---
+
+## Connect
+
+<p>
+  <a href="https://www.linkedin.com/in/0xsonu/">
+    <img height="30" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://leetcode.com/u/0xsonu/">
+    <img height="30" src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  </a>
+  <a href="https://twitter.com/sonuk08">
+    <img height="30" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+  </a>
+</p>
+
+<p align="center"><i>Always learning. Always building. Always optimizing.</i></p>
