@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./sde_sonu.png" alt="Sonu Kumar — Software Engineer | Build, Optimize, Scale" width="100%" />
+  <img src="./sde_sonu.png" alt="Sonu Kumar - Software Engineer | Build, Optimize, Scale" width="100%" />
 </p>
 
 <h1 align="center">Hey, I'm Sonu Kumar 👋</h1>
@@ -16,13 +16,13 @@ I’m a Software Engineer with **3+ years of experience** building backend appli
 
 I enjoy understanding software from first principles: profiling hot paths, reasoning about memory and concurrency, designing reliable data pipelines, and making systems perform predictably under load. My primary engineering languages are **Java and Rust**, and I also work with technologies across backend development, automation, and infrastructure.
 
-> **Build · Optimize · Scale** — Turning ideas into reliable systems.
+> **Build · Optimize · Scale** - Turning ideas into reliable systems.
 
 ---
 
 ## Professional Experience
 
-### Tata Consultancy Services — Software Developer
+### Tata Consultancy Services - Software Developer
 **Ericsson | January 2024 – Present | Mumbai, India**
 
 - Develop and improve **production-grade telecom streaming microservices** using **Java and Rust**, with a focus on low-latency processing and predictable performance.
@@ -32,7 +32,7 @@ I enjoy understanding software from first principles: profiling hot paths, reaso
 - Develop performance-critical tooling in **Rust**, focusing on efficient memory use, CPU utilization, and safe low-level processing.
 - Work with **Kubernetes and cloud-native environments** to deploy, operate, and validate streaming workloads.
 
-### Dappunk — Full Stack Developer
+### Dappunk - Full Stack Developer
 **Remote | May 2023 – January 2024**
 
 - Built frontend experiences using **React Native and TypeScript**, contributing to more than **100 application screens**.
@@ -89,14 +89,31 @@ I also actively explore **AI/ML, 3D graphics and game-engine development, and ge
 
 ## GitHub
 
-<p align="center">
+<!-- <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=0xsonu&show_icons=true&theme=tokyonight&hide_border=true" alt="Sonu's GitHub statistics" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xsonu&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Most used languages" />
 </p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=0xsonu&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</p>
+</p> -->
+
+<a href="https://github.com/0xsonu/">
+  <img align="center" height="230px" src="https://github-readme-streak-stats.herokuapp.com/?user=0xsonu&theme=chartreuse-dark&layout=compact" />
+  <img align="center" src="https://github-profile-trophy.vercel.app/?username=0xsonu&column=2&row=2&layout=compact&theme=darkhub&no-frame=true&no-bg=true"/>
+</a>
+
+<a href="https://github.com/0xsonu/">
+  <img align="center" height="280px" src="https://github-readme-activity-graph.vercel.app/graph?username=0xsonu&bg_color=000000&color=7ffe00&line=00adfe&point=7ffe00&area=true&custom_title=Recent%20Contribution%20Activity" />
+</a>
+
+<a href="https://github.com/0xsonu/">
+  <img align="center" src="https://github-readme-stats-0xsonu.vercel.app/api/top-langs/?username=0xsonu&theme=chartreuse-dark&langs_count=5&count_private=true&hide=css,html"/>
+</a>
+
+<a href="https://github.com/0xsonu/">
+  <img align="center" src="https://github-readme-stats-0xsonu.vercel.app/api/?username=0xsonu&theme=chartreuse-dark&count_private=true&show_icons=true&line_height=40&rank_icon=percentile" />
+</a>
 
 ---
 
