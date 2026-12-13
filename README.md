@@ -2,7 +2,12 @@
   <img src="./sde_sonu.png" alt="Sonu Kumar - Software Engineer | Build, Optimize, Scale" width="100%" />
 </p>
 
-<h1 align="center">Hey, I'm Sonu Kumar 👋</h1>
+<h1 align="center">
+  Hey, I'm Sonu Kumar
+  <picture>
+    <img src="./wave.gif" width="30" height="30" alt="👋">
+  </picture>
+</h1>
 
 <h3 align="center">Software Engineer · Backend & Systems Engineering · High-Performance Distributed Systems</h3>
 
@@ -99,24 +104,24 @@ I also actively explore **AI/ML, 3D graphics and game-engine development, and ge
 </p> -->
 
 <a href="https://github.com/0xsonu/">
-  <img align="center" height="230px" src="https://github-readme-streak-stats.herokuapp.com/?user=0xsonu&theme=chartreuse-dark&layout=compact" />
-  <img align="center" src="https://github-profile-trophy.vercel.app/?username=0xsonu&column=2&row=2&layout=compact&theme=darkhub&no-frame=true&no-bg=true"/>
+  <img align="center" height="230px" src="https://github-readme-streak-stats.herokuapp.com/?user=0xsonu&theme=tokyonight&layout=compact" />
+  <img align="center" src="https://github-profile-repo.vercel.app/?username=0xsonu&column=2&row=2&layout=compact&theme=darkhub&no-frame=true&no-bg=true"/>
 </a>
 
 <a href="https://github.com/0xsonu/">
-  <img align="center" height="280px" src="https://github-readme-activity-graph.vercel.app/graph?username=0xsonu&bg_color=000000&color=7ffe00&line=00adfe&point=7ffe00&area=true&custom_title=Recent%20Contribution%20Activity" />
+  <img align="center" height="280px" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=0xsonu&theme=tokyo-night&area=true&custom_title=Recent%20Contribution%20Activity" />
 </a>
 
 <a href="https://github.com/0xsonu/">
-  <img align="center" src="https://github-readme-stats-0xsonu.vercel.app/api/top-langs/?username=0xsonu&theme=chartreuse-dark&langs_count=5&count_private=true&hide=css,html"/>
+  <img align="center" src="https://github-readme-stats-0xsonu.vercel.app/api/top-langs/?username=0xsonu&theme=tokyonight&langs_count=5&count_private=true&hide=css,html"/>
 </a>
 
 <a href="https://github.com/0xsonu/">
-  <img align="center" src="https://github-readme-stats-0xsonu.vercel.app/api/?username=0xsonu&theme=chartreuse-dark&count_private=true&show_icons=true&line_height=40&rank_icon=percentile" />
+  <img align="center" src="https://github-readme-stats-0xsonu.vercel.app/api/?username=0xsonu&theme=tokyonight&count_private=true&show_icons=true&line_height=40&rank_icon=percentile" />
 </a>
 
 ---
-
+<!-- 
 ## Selected Repositories
 
 <p>
@@ -126,9 +131,10 @@ I also actively explore **AI/ML, 3D graphics and game-engine development, and ge
   <a href="https://github.com/0xsonu/Placement-prepration">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=0xsonu&repo=Placement-prepration&theme=tokyonight&hide_border=true" alt="Placement preparation repository" />
   </a>
-</p>
+</p> 
 
 ---
+-->
 
 ## Connect
 
