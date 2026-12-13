@@ -92,33 +92,59 @@ I also actively explore **AI/ML, 3D graphics and game-engine development, and ge
 
 ---
 
-## GitHub
+## Stats
+
+<img align="center" src="https://github-profile-repo.vercel.app/?username=0xsonu&column=10&row=1&layout=compact&theme=darkhub&no-frame=true&no-bg=true"/>
+
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="middle">
+        <img src="https://leetcard.jacoblin.cool/0xsonu?ext=contest" width="100%" />
+    </td>
+    <td width="50%" align="center" valign="middle">
+        <img src="https://github-readme-stats-0xsonu.vercel.app/api/?username=0xsonu&theme=chartreuse-dark&count_private=true&show_icons=true&line_height=24&rank_icon=percentile" width="100%" />
+      <br>
+        <img src="https://github-readme-streak-stats.herokuapp.com/?user=0xsonu&theme=chartreuse-dark&layout=compact" width="100%" />
+    </td>
+  </tr>
+</table>
+<table>
+  <tr>
+    <td width="60%" align="center" valign="middle">
+      <a href="https://github.com/0xsonu/">
+        <img
+          src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=0xsonu&theme=chartreuse-dark&area=true&custom_title=Recent%20Contribution%20Activity"
+          width="100%"
+          height="280"
+          alt="Recent Contribution Activity"
+        />
+      </a>
+    </td>
+    <td width="40%" align="center" valign="middle">
+      <a href="https://github.com/0xsonu/">
+        <img
+          src="https://github-readme-stats-0xsonu.vercel.app/api/top-langs/?username=0xsonu&theme=chartreuse-dark&langs_count=5&count_private=true&hide=css,html&layout=compact"
+          width="100%"
+          alt="Top Languages"
+        />
+      </a>
+    </td>
+  </tr>
+</table>
 
 <!-- <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=0xsonu&show_icons=true&theme=tokyonight&hide_border=true" alt="Sonu's GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xsonu&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Most used languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=0xsonu&show_icons=true&theme=chartreuse-dark&hide_border=true" alt="Sonu's GitHub statistics" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xsonu&layout=compact&theme=chartreuse-dark&hide_border=true&langs_count=6" alt="Most used languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=0xsonu&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=0xsonu&theme=chartreuse-dark&hide_border=true" alt="GitHub contribution streak" />
 </p> -->
 
-<a href="https://github.com/0xsonu/">
-  <img align="center" height="230px" src="https://github-readme-streak-stats.herokuapp.com/?user=0xsonu&theme=tokyonight&layout=compact" />
-  <img align="center" src="https://github-profile-repo.vercel.app/?username=0xsonu&column=2&row=2&layout=compact&theme=darkhub&no-frame=true&no-bg=true"/>
-</a>
 
-<a href="https://github.com/0xsonu/">
-  <img align="center" height="280px" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=0xsonu&theme=tokyo-night&area=true&custom_title=Recent%20Contribution%20Activity" />
-</a>
 
-<a href="https://github.com/0xsonu/">
-  <img align="center" src="https://github-readme-stats-0xsonu.vercel.app/api/top-langs/?username=0xsonu&theme=tokyonight&langs_count=5&count_private=true&hide=css,html"/>
-</a>
 
-<a href="https://github.com/0xsonu/">
-  <img align="center" src="https://github-readme-stats-0xsonu.vercel.app/api/?username=0xsonu&theme=tokyonight&count_private=true&show_icons=true&line_height=40&rank_icon=percentile" />
-</a>
 
 ---
 <!-- 
@@ -126,10 +152,10 @@ I also actively explore **AI/ML, 3D graphics and game-engine development, and ge
 
 <p>
   <a href="https://github.com/0xsonu/AWS_Backend">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=0xsonu&repo=AWS_Backend&theme=tokyonight&hide_border=true" alt="AWS Backend repository" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=0xsonu&repo=AWS_Backend&theme=chartreuse-dark&hide_border=true" alt="AWS Backend repository" />
   </a>
   <a href="https://github.com/0xsonu/Placement-prepration">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=0xsonu&repo=Placement-prepration&theme=tokyonight&hide_border=true" alt="Placement preparation repository" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=0xsonu&repo=Placement-prepration&theme=chartreuse-dark&hide_border=true" alt="Placement preparation repository" />
   </a>
 </p> 
 
