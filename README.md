@@ -94,7 +94,23 @@ I also actively explore **AI/ML, 3D graphics and game-engine development, and ge
 
 ## Stats
 
-<img align="center" src="https://github-profile-repo.vercel.app/?username=0xsonu&column=10&row=1&layout=compact&theme=darkhub&no-frame=true&no-bg=true"/>
+<table>
+  <tr>
+    <td width="100%" align="center" valign="middle">
+      <img align="center" src="https://github-profile-repo.vercel.app/?username=0xsonu&column=10&row=1&layout=compact&theme=darkhub&no-frame=true&no-bg=true"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="100%" align="center" valign="middle">
+      <img
+          src="https://leetcode-stats-six.vercel.app/0xsonu/graph?theme=dark"
+          width="100%"
+          height="280"
+          alt="Recent Solved"
+        />
+    </td>
+  </tr>
+</table>
 
 
 <table>
